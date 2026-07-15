@@ -1,13 +1,13 @@
 # 31209_2025_Johnette_LearnersLink
-# Student Tutoring Platform Database System
+# LearnersLink
 
 ## Project Overview
 
-The **Student Tutoring Platform Database System** is an Oracle Database project developed to manage tutoring services within a university environment.
+**LearnersLink** is an Oracle Database project developed to manage tutoring services within a university environment.
 
 The purpose of this system is to provide a structured platform where students can connect with tutors, request tutoring sessions, manage courses, track payments, and provide feedback.
 
-This project demonstrates the use of **Oracle SQL and PL/SQL** concepts, including database design, relational modeling, procedures, functions, packages, triggers, and exception handling.
+This project demonstrates the use of Oracle SQL and PL/SQL concepts, including database design, relational modeling, procedures, functions, packages, triggers, and exception handling.
 
 ---
 
@@ -82,7 +82,16 @@ The design process included:
 5. Defining primary and foreign keys
 6. Applying database constraints
 
----
+## Proposed Solution
+
+LearnersLink provides a centralized database solution that:
+
+- Stores student and tutor information
+- Manages tutoring sessions
+- Organizes courses
+- Tracks payments
+- Collects student feedback
+- Maintains data consistency through database rules
 
 # Database Tables
 
@@ -173,6 +182,30 @@ The main relationships include:
 Primary keys and foreign keys were implemented to maintain database integrity.
 
 ---
+LearnersLink
+
+│
+├── SQL_Scripts
+│   ├── create_tables.sql
+│   ├── insert_data.sql
+│   └── queries.sql
+│
+├── PL_SQL
+│   ├── TUTORPACKAGE.sql
+│   ├── procedures.sql
+│   ├── functions.sql
+│   └── triggers.sql
+│
+├── Documentation
+│   ├── ER_Diagram.png
+│   └── Project_Report.pdf
+│
+├── Screenshots
+│   ├── database_tables.png
+│   ├── package_execution.png
+│   └── trigger_testing.png
+│
+└── README.md
 
 # SQL Implementation
 
@@ -558,6 +591,14 @@ The database system was tested through:
 - Package testing
 - Trigger testing
 - Constraint validation
+
+# Conclusion
+
+LearnersLink demonstrates how Oracle SQL and PL/SQL can be used to develop a structured database solution for a real-world academic support system.
+
+The project successfully integrates database design, programming logic, automation, and security mechanisms to support efficient tutoring management.
+
+By implementing relational database principles, PL/SQL programming, packages, procedures, functions, and triggers, LearnersLink provides a scalable and reliable platform that improves how students and tutors interact within a university environment.
 
 ---
 
